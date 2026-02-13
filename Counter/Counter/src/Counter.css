@@ -1,0 +1,64 @@
+/* Full screen center */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  /* Counter Card */
+  .counter-container {
+    background: white;
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: 0.3s ease;
+  }
+  
+  .counter-container:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* Number Style */
+  .counter-value {
+    font-size: 60px;
+    margin: 20px 0;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  /* Button Style */
+  button {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: white;
+  }
+  
+  /* Increment Button */
+  button:first-child {
+    background-color: #4CAF50;
+  }
+  
+  button:first-child:hover {
+    background-color: #45a049;
+  }
+  
+  /* Decrement Button */
+  button:last-child {
+    background-color: #f44336;
+  }
+  
+  button:last-child:hover {
+    background-color: #d32f2f;
+  }
+  
